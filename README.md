@@ -14,23 +14,6 @@
 
   <br /><br />
 
-  <!-- Showcase Collage (Universal GitHub Compatible) -->
-  <p align="center">
-    <a href="https://github.com/znhacks/znhacks">
-      <img src="https://raw.githubusercontent.com/znhacks/znhacks/main/Screenshot%202026-08-03%20203236.png" width="30%" alt="Left Showcase" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/znhacks/znhacks">
-      <img src="https://raw.githubusercontent.com/znhacks/znhacks/main/2.png" width="34%" alt="Center Showcase" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/znhacks/znhacks">
-      <img src="https://raw.githubusercontent.com/znhacks/znhacks/main/Screenshot%202026-08-03%20203231.png" width="30%" alt="Right Showcase" />
-    </a>
-  </p>
-
-  <br /><br />
-
   <!-- About Me -->
   <h2>💫 About Me</h2>
 
@@ -39,7 +22,6 @@
   </a>
   
   <p>
-    🎀 Miko Alkan.<br>
     🐞 Bug hunter mindset, always trying to find and fix hidden issues.<br>
     💻 Coding while testing things directly to catch bugs faster.<br>
     🛠️ Prefer refining and cleaning logic instead of rushing results.<br>
